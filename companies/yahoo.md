@@ -9,6 +9,6 @@
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>
     <tr><td>206</td><td><a href="https://leetcode.com/problems/reverse-linked-list/#/description">Reverse Linked List</a></a></td><td>39.4%</td><td>Easy</td></tr>
     <tr><td>217</td><td><a href="https://leetcode.com/problems/contains-duplicate/#/description">Contains Duplicate</a></td><td>41.1%</td><td>Easy</td></tr>
-    <tr><td>284</td><td>Peeking Iterator</td><td>33.5%</td><td>Medium</td></tr>
+    <tr><td>284</td><td><a href="https://leetcode.com/problems/peeking-iterator/#/description">Peeking Iterator</a></td><td>33.5%</td><td>Medium</td></tr>
     <tr><td>297</td><td><a href="https://leetcode.com/problems/serialize-and-deserialize-binary-tree/#/description">Serialize and Deserialize Binary Tree</a></td><td>27.8%</td><td>Hard</td></tr>
 </table>

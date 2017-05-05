@@ -16,7 +16,7 @@
     <tr><td>24</td><td>Swap Nodes in Pairs</td><td>35.1%</td><td>Easy</td></tr>
     <tr><td>26</td><td><a href="https://leetcode.com/problems/remove-duplicates-from-sorted-array/#/description">Remove Duplicates from Sorted Array</a></td><td>33.4%</td><td>Easy</td></tr>
     <tr><td>33</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/#/description">Search in Rotated Sorted Array</a></td><td>30.2%</td><td>Hard</td></tr>
-    <tr><td>42</td><td>Trapping Rain Water</td><td>32.2%</td><td>Hard</td></tr>
+    <tr><td>42</td><td><a href="https://leetcode.com/problems/trapping-rain-water/#/description">Trapping Rain Water</a></td><td>32.2%</td><td>Hard</td></tr>
     <tr><td>49</td><td><a href="https://leetcode.com/problems/anagrams/#/description">Group Anagrams</a></td><td>27.4%</td><td>Medium</td></tr>
     <tr><td>50</td><td><a href="https://leetcode.com/problems/powx-n/#/description">Pow(x, n)</a></td><td>27.9%</td><td>Medium</td></tr>
     <tr><td>53</td><td>Maximum Subarray</td><td>36.6%</td><td>Medium</td></tr>
@@ -43,7 +43,7 @@
     <tr><td>141</td><td>Linked List Cycle</td><td>37.0%</td><td>Medium</td></tr>
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>
     <tr><td>151</td><td>Reverse Words in a String</td><td>15.7%</td><td>Medium</td></tr>
-    <tr><td>155</td><td>Min Stack</td><td>22.0%</td><td>Easy</td></tr>
+    <tr><td>155</td><td><a href="https://leetcode.com/problems/min-stack/#/description">Min Stack</a></td><td>22.0%</td><td>Easy</td></tr>
     <tr><td>158</td><td><a href="https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times/#/description">Read N Characters Given Read4 II - Call multiple times</a></td><td>23.4%</td><td>Hard</td></tr>
     <tr><td>160</td><td><a href="https://leetcode.com/problems/intersection-of-two-linked-lists/#/description">Intersection of Two Linked Lists</a></td><td>30.2%</td><td>Easy</td></tr>
     <tr><td>172</td><td>Factorial Trailing Zeroes</td><td>32.7%</td><td>Easy</td></tr>
@@ -52,7 +52,7 @@
     <tr><td>208</td><td><a href="https://leetcode.com/problems/implement-trie-prefix-tree/#/description">Implement Trie (Prefix Tree)</a></td><td>25.3%</td><td>Medium</td></tr>
     <tr><td>215</td><td><a href="https://leetcode.com/problems/kth-largest-element-in-an-array/#/description">Kth Largest Element in an Array</a></td><td>33.1%</td><td>Medium</td></tr>
     <tr><td>225</td><td>Implement Stack using Queues</td><td>30.5%</td><td>Easy</td></tr>
-    <tr><td>230</td><td>Kth Smallest Element in a BST</td><td>37.6%</td><td>Medium</td></tr>
+    <tr><td>230</td><td><a href="https://leetcode.com/problems/kth-smallest-element-in-a-bst/#/description">Kth Smallest Element in a BST</a></td><td>37.6%</td><td>Medium</td></tr>
     <tr><td>232</td><td>Implement Queue using Stacks</td><td>33.9%</td><td>Easy</td></tr>
     <tr><td>268</td><td>Missing Number</td><td>40.0%</td><td>Medium</td></tr>
     <tr><td>274</td><td><a href="https://leetcode.com/problems/h-index/#/description">H-Index</a></td><td>29.3%</td><td>Medium</td></tr>

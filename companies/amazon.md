@@ -10,7 +10,7 @@
     <tr><td>20</td><td><a href="https://leetcode.com/problems/valid-parentheses/#/description">Valid Parentheses</a></td><td>29.3%</td><td>Easy</td></tr>
     <tr><td>21</td><td>Merge Two Sorted Lists</td><td>35.4%</td><td>Easy</td></tr>
     <tr><td>23</td><td><a href="https://leetcode.com/problems/merge-k-sorted-lists/#/description">Merge k Sorted Lists</a></td><td>23.3%</td><td>Hard</td></tr>
-    <tr><td>42</td><td>Trapping Rain Water</td><td>32.2%</td><td>Hard</td></tr>
+    <tr><td>42</td><td><a href="https://leetcode.com/problems/trapping-rain-water/#/description">Trapping Rain Water</a></td><td>32.2%</td><td>Hard</td></tr>
     <tr><td>48</td><td>Rotate Image</td><td>34.6%</td><td>Medium</td></tr>
     <tr><td>49</td><td><a href="https://leetcode.com/problems/anagrams/#/description">Group Anagrams</a></td><td>27.4%</td><td>Medium</td></tr>
     <tr><td>78</td><td>Subsets</td><td>31.3%</td><td>Medium</td></tr>
@@ -24,7 +24,7 @@
     <tr><td>139</td><td><a href="https://leetcode.com/problems/word-break/#/description">Word Break</a></td><td>25.2%</td><td>Medium</td></tr>
     <tr><td>141</td><td>Linked List Cycle</td><td>37.0%</td><td>Medium</td></tr>
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>
-    <tr><td>155</td><td>Min Stack</td><td>22.0%</td><td>Easy</td></tr>
+    <tr><td>155</td><td><a href="https://leetcode.com/problems/min-stack/#/description">Min Stack</a></td><td>22.0%</td><td>Easy</td></tr>
     <tr><td>160</td><td><a href="https://leetcode.com/problems/intersection-of-two-linked-lists/#/description">Intersection of Two Linked Lists</a></td><td>30.2%</td><td>Easy</td></tr>
     <tr><td>167</td><td>Two Sum II - Input array is sorted</td><td>47.8%</td><td>Medium</td></tr>
     <tr><td>186</td><td>Reverse Words in a String II</td><td>29.1%</td><td>Medium</td></tr>
@@ -37,8 +37,8 @@
     <tr><td>235</td><td><a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/#/description">Lowest Common Ancestor of a Binary Search Tree</a></td><td>37.7%</td><td>Easy</td></tr>
     <tr><td>236</td><td><a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/#/description">Lowest Common Ancestor of a Binary Tree</a></td><td>28.8%</td><td>Medium</td></tr>
     <tr><td>238</td><td><a href="https://leetcode.com/problems/product-of-array-except-self/#/description">Product of Array Except Self</a></td><td>42.6%</td><td>Medium</td></tr>
-    <tr><td>239</td><td>Sliding Window Maximum</td><td>27.3%</td><td>Hard</td></tr>
-    <tr><td>240</td><td>Search a 2D Matrix II</td><td>34.4%</td><td>Medium</td></tr>
+    <tr><td>239</td><td><a href="https://leetcode.com/problems/sliding-window-maximum/#/description">Sliding Window Maximum</a></td><td>27.3%</td><td>Hard</td></tr>
+    <tr><td>240</td><td><a href="https://leetcode.com/problems/search-a-2d-matrix-ii/#/description">Search a 2D Matrix II</a></td><td>34.4%</td><td>Medium</td></tr>
     <tr><td>242</td><td>Valid Anagram</td><td>41.7%</td><td>Easy</td></tr>
     <tr><td>297</td><td><a href="https://leetcode.com/problems/serialize-and-deserialize-binary-tree/#/description">Serialize and Deserialize Binary Tree</a></td><td>27.8%</td><td>Hard</td></tr>
 </table>

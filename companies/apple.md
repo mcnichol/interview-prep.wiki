@@ -6,7 +6,7 @@
     <tr><td>21</td><td>Merge Two Sorted Lists</td><td>35.4%</td><td>Easy</td></tr>
     <tr><td>28</td><td><a href="https://leetcode.com/problems/implement-strstr/#/description">Implement strStr()</a></td><td>24.8%</td><td>Easy</td></tr>
     <tr><td>36</td><td>Valid Sudoku</td><td>30.5%</td><td>Easy</td></tr>
-    <tr><td>42</td><td>Trapping Rain Water</td><td>32.2%</td><td>Hard</td></tr>
+    <tr><td>42</td><td><a href="https://leetcode.com/problems/trapping-rain-water/#/description">Trapping Rain Water</a></td><td>32.2%</td><td>Hard</td></tr>
     <tr><td>48</td><td>Rotate Image</td><td>34.6%</td><td>Medium</td></tr>
     <tr><td>69</td><td><a href="https://leetcode.com/problems/sqrtx/#/description">Sqrt(x)</a></td><td>25.2%</td><td>Medium</td></tr>
     <tr><td>70</td><td><a href="https://leetcode.com/problems/climbing-stairs/#/description">Climbing Stairs</a></td><td>36.7%</td><td>Easy</td></tr>
@@ -25,7 +25,7 @@
     <tr><td>236</td><td><a href="https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/#/description">Lowest Common Ancestor of a Binary Tree</a></td><td>28.8%</td><td>Medium</td></tr>
     <tr><td>237</td><td><a href="https://leetcode.com/problems/delete-node-in-a-linked-list/#/description">Delete Node in a Linked List</a></td><td>43.7%</td><td>Easy</td></tr>
     <tr><td>238</td><td><a href="https://leetcode.com/problems/product-of-array-except-self/#/description">Product of Array Except Self</a></td><td>42.6%</td><td>Medium</td></tr>
-    <tr><td>240</td><td>Search a 2D Matrix II</td><td>34.4%</td><td>Medium</td></tr>
+    <tr><td>240</td><td><a href="https://leetcode.com/problems/search-a-2d-matrix-ii/#/description">Search a 2D Matrix II</a></td><td>34.4%</td><td>Medium</td></tr>
     <tr><td>257</td><td><a href="https://leetcode.com/problems/binary-tree-paths/#/description">Binary Tree Paths</a></td><td>28.4%</td><td>Easy</td></tr>
-    <tr><td>284</td><td>Peeking Iterator</td><td>33.5%</td><td>Medium</td></tr>
+    <tr><td>284</td><td><a href="https://leetcode.com/problems/peeking-iterator/#/description">Peeking Iterator</a></td><td>33.5%</td><td>Medium</td></tr>
 </table>

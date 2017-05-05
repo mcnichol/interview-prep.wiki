@@ -6,12 +6,12 @@
     <tr><td>12</td><td>Integer to Roman</td><td>38.8%</td><td>Medium</td></tr>
     <tr><td>20</td><td><a href="https://leetcode.com/problems/valid-parentheses/#/description">Valid Parentheses</a></td><td>29.3%</td><td>Easy</td></tr>
     <tr><td>23</td><td><a href="https://leetcode.com/problems/merge-k-sorted-lists/#/description">Merge k Sorted Lists</a></td><td>23.3%</td><td>Hard</td></tr>
-    <tr><td>42</td><td>Trapping Rain Water</td><td>32.2%</td><td>Hard</td></tr>
+    <tr><td>42</td><td><a href="https://leetcode.com/problems/trapping-rain-water/#/description">Trapping Rain Water</a></td><td>32.2%</td><td>Hard</td></tr>
     <tr><td>43</td><td><a href="https://leetcode.com/problems/multiply-strings/#/description">Multiply Strings</a></td><td>23.4%</td><td>Medium</td></tr>
     <tr><td>56</td><td><a href="https://leetcode.com/problems/merge-intervals/#/description">Merge Intervals</a></td><td>25.3%</td><td>Hard</td></tr>
     <tr><td>60</td><td>Permutation Sequence</td><td>25.1%</td><td>Medium</td></tr>
     <tr><td>118</td><td>Pascal’s Triangle</td><td>33.3%</td><td>Easy</td></tr>
-    <tr><td>140</td><td>Word Break II</td><td>19.7%</td><td>Hard</td></tr>
+    <tr><td>140</td><td><a href="https://leetcode.com/problems/word-break-ii/#/description">Word Break II</a></td><td>19.7%</td><td>Hard</td></tr>
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>
     <tr><td>149</td><td>Max Points on a Line</td><td>14.2%</td><td>Hard</td></tr>
     <tr><td>161</td><td><a href="https://leetcode.com/problems/one-edit-distance/#/description">One Edit Distance</a></td><td>28.4%</td><td>Medium</td></tr>

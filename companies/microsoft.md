@@ -21,7 +21,7 @@
     <tr><td>47</td><td>Permutations II</td><td>28.0%</td><td>Medium</td></tr>
     <tr><td>48</td><td>Rotate Image</td><td>34.6%</td><td>Medium</td></tr>
     <tr><td>53</td><td>Maximum Subarray</td><td>36.6%</td><td>Medium</td></tr>
-    <tr><td>54</td><td>Spiral Matrix</td><td>22.5%</td><td>Medium</td></tr>
+    <tr><td>54</td><td><a href="https://leetcode.com/problems/spiral-matrix/#/description">Spiral Matrix</a></td><td>22.5%</td><td>Medium</td></tr>
     <tr><td>55</td><td>Jump Game</td><td>28.2%</td><td>Medium</td></tr>
     <tr><td>56</td><td><a href="https://leetcode.com/problems/merge-intervals/#/description">Merge Intervals</a></td><td>25.3%</td><td>Hard</td></tr>
     <tr><td>71</td><td><a href="https://leetcode.com/problems/simplify-path/#/description">Simplify Path</a></td><td>21.9%</td><td>Medium</td></tr>
@@ -49,7 +49,7 @@
     <tr><td>151</td><td>Reverse Words in a String</td><td>15.7%</td><td>Medium</td></tr>
     <tr><td>153</td><td>Find Minimum in Rotated Sorted Array</td><td>36.1%</td><td>Medium</td></tr>
     <tr><td>160</td><td><a href="https://leetcode.com/problems/intersection-of-two-linked-lists/#/description">Intersection of Two Linked Lists</a></td><td>30.2%</td><td>Easy</td></tr>
-    <tr><td>162</td><td>Find Peak Element</td><td>33.0%</td><td>Medium</td></tr>
+    <tr><td>162</td><td><a href="https://leetcode.com/problems/find-peak-element/#/description">Find Peak Element</a></td><td>33.0%</td><td>Medium</td></tr>
     <tr><td>165</td><td>Compare Version Numbers</td><td>17.4%</td><td>Easy</td></tr>
     <tr><td>168</td><td><a href="https://leetcode.com/problems/excel-sheet-column-title/#/description">Excel Sheet Column Title</a></td><td>21.6%</td><td>Easy</td></tr>
     <tr><td>171</td><td>Excel Sheet Column Number</td><td>41.5%</td><td>Easy</td></tr>
@@ -73,7 +73,7 @@
     <tr><td>238</td><td><a href="https://leetcode.com/problems/product-of-array-except-self/#/description">Product of Array Except Self</a></td><td>42.6%</td><td>Medium</td></tr>
     <tr><td>258</td><td><a href="https://leetcode.com/problems/add-digits/#/description">Add Digits</a></td><td>48.4%</td><td>Easy</td></tr>
     <tr><td>268</td><td>Missing Number</td><td>40.0%</td><td>Medium</td></tr>
-    <tr><td>270</td><td>Closest Binary Search Tree Value</td><td>34.3%</td><td>Easy</td></tr>
+    <tr><td>270</td><td><a href="https://leetcode.com/problems/closest-binary-search-tree-value/#/description">Closest Binary Search Tree Value</a></td><td>34.3%</td><td>Easy</td></tr>
     <tr><td>273</td><td><a href="https://leetcode.com/problems/integer-to-english-words/#/description">Integer to English Words</a></td><td>18.7%</td><td>Hard</td></tr>
     <tr><td>285</td><td><a href="https://leetcode.com/problems/inorder-successor-in-bst/#/description">Inorder Successor in BST</a></td><td>35.6%</td><td>Medium</td></tr>
     <tr><td>297</td><td><a href="https://leetcode.com/problems/serialize-and-deserialize-binary-tree/#/description">Serialize and Deserialize Binary Tree</a></td><td>27.8%</td><td>Hard</td></tr>

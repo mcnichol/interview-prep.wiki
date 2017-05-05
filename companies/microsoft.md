@@ -34,14 +34,14 @@
     <tr><td>98</td><td><a href="https://leetcode.com/problems/validate-binary-search-tree/#/description">Validate Binary Search Tree</a></td><td>20.9%</td><td>Medium</td></tr>
     <tr><td>101</td><td><a href="https://leetcode.com/problems/symmetric-tree/#/description">Symmetric Tree</a></td><td>33.9%</td><td>Easy</td></tr>
     <tr><td>102</td><td><a href="https://leetcode.com/problems/binary-tree-level-order-traversal/#/description">Binary Tree Level Order Traversal</a></td><td>32.7%</td><td>Easy</td></tr>
-    <tr><td>103</td><td>Binary Tree Zigzag Level Order Traversal</td><td>28.6%</td><td>Medium</td></tr>
-    <tr><td>106</td><td>Construct Binary Tree from Inorder and Postorder Traversal</td><td>29.0%</td><td>Medium</td></tr>
-    <tr><td>112</td><td>Path Sum</td><td>31.3%</td><td>Easy</td></tr>
-    <tr><td>114</td><td>Flatten Binary Tree to Linked List</td><td>31.0%</td><td>Medium</td></tr>
-    <tr><td>116</td><td>Populating Next Right Pointers in Each Node</td><td>36.5%</td><td>Medium</td></tr>
+    <tr><td>103</td><td><a href="https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/#/description">Binary Tree Zigzag Level Order Traversal</a></td><td>28.6%</td><td>Medium</td></tr>
+    <tr><td>106</td><td><a href="https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/#/description">Construct Binary Tree from Inorder and Postorder Traversal</a></td><td>29.0%</td><td>Medium</td></tr>
+    <tr><td>112</td><td><a href="https://leetcode.com/problems/path-sum/#/description">Path Sum</a></td><td>31.3%</td><td>Easy</td></tr>
+    <tr><td>114</td><td><a href="https://leetcode.com/problems/flatten-binary-tree-to-linked-list/#/description">Flatten Binary Tree to Linked List</a></td><td>31.0%</td><td>Medium</td></tr>
+    <tr><td>116</td><td><a href="https://leetcode.com/problems/populating-next-right-pointers-in-each-node/#/description">Populating Next Right Pointers in Each Node</a></td><td>36.5%</td><td>Medium</td></tr>
     <tr><td>117</td><td><a href="https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/#/description">Populating Next Right Pointers in Each Node II</a></td><td>32.8%</td><td>Hard</td></tr>
     <tr><td>121</td><td><a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock/#/description">Best Time to Buy and Sell Stock</a></td><td>36.0%</td><td>Easy</td></tr>
-    <tr><td>124</td><td>Binary Tree Maximum Path Sum</td><td>23.3%</td><td>Hard</td></tr>
+    <tr><td>124</td><td><a href="https://leetcode.com/problems/binary-tree-maximum-path-sum/#/description">Binary Tree Maximum Path Sum</a></td><td>23.3%</td><td>Hard</td></tr>
     <tr><td>125</td><td><a href="https://leetcode.com/problems/valid-palindrome/#/description">Valid Palindrome</a></td><td>23.8%</td><td>Easy</td></tr>
     <tr><td>138</td><td><a href="https://leetcode.com/problems/copy-list-with-random-pointer/#/description">Copy List with Random Pointer</a></td><td>26.1%</td><td>Hard</td></tr>
     <tr><td>141</td><td><a href="https://leetcode.com/problems/linked-list-cycle/#/description">Linked List Cycle</a></td><td>37.0%</td><td>Medium</td></tr>

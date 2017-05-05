@@ -13,7 +13,7 @@
     <tr><td>118</td><td>Pascal’s Triangle</td><td>33.3%</td><td>Easy</td></tr>
     <tr><td>140</td><td><a href="https://leetcode.com/problems/word-break-ii/#/description">Word Break II</a></td><td>19.7%</td><td>Hard</td></tr>
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>
-    <tr><td>149</td><td>Max Points on a Line</td><td>14.2%</td><td>Hard</td></tr>
+    <tr><td>149</td><td><a href="https://leetcode.com/problems/max-points-on-a-line/#/description">Max Points on a Line</a></td><td>14.2%</td><td>Hard</td></tr>
     <tr><td>161</td><td><a href="https://leetcode.com/problems/one-edit-distance/#/description">One Edit Distance</a></td><td>28.4%</td><td>Medium</td></tr>
     <tr><td>202</td><td><a href="https://leetcode.com/problems/happy-number/#/description">Happy Number</a></td><td>36.5%</td><td>Easy</td></tr>
     <tr><td>206</td><td><a href="https://leetcode.com/problems/reverse-linked-list/#/description">Reverse Linked List</a></a></td><td>39.4%</td><td>Easy</td></tr>

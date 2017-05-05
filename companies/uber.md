@@ -19,7 +19,7 @@
     <tr><td>76</td><td><a href="https://leetcode.com/problems/minimum-window-substring/#/description">Minimum Window Substring</a></td><td>21.2%</td><td>Hard</td></tr>
     <tr><td>78</td><td><a href="https://leetcode.com/problems/subsets/#/description">Subsets</a></td><td>31.3%</td><td>Medium</td></tr>
     <tr><td>91</td><td><a href="https://leetcode.com/problems/decode-ways/#/description">Decode Ways</a></td><td>17.5%</td><td>Medium</td></tr>
-    <tr><td>104</td><td>Maximum Depth of Binary Tree</td><td>47.8%</td><td>Easy</td></tr>
+    <tr><td>104</td><td><a href="https://leetcode.com/problems/maximum-depth-of-binary-tree/#/description">Maximum Depth of Binary Tree</a></td><td>47.8%</td><td>Easy</td></tr>
     <tr><td>121</td><td><a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock/#/description">Best Time to Buy and Sell Stock</a></td><td>36.0%</td><td>Easy</td></tr>
     <tr><td>125</td><td><a href="https://leetcode.com/problems/valid-palindrome/#/description">Valid Palindrome</a></td><td>23.8%</td><td>Easy</td></tr>
     <tr><td>133</td><td><a href="https://leetcode.com/problems/clone-graph/#/description">Clone Graph</a></td><td>24.9%</td><td>Medium</td></tr>
@@ -37,7 +37,7 @@
     <tr><td>230</td><td><a href="https://leetcode.com/problems/kth-smallest-element-in-a-bst/#/description">Kth Smallest Element in a BST</a></td><td>37.6%</td><td>Medium</td></tr>
     <tr><td>242</td><td><a href="https://leetcode.com/problems/valid-anagram/#/description">Valid Anagram</a></td><td>41.7%</td><td>Easy</td></tr>
     <tr><td>249</td><td><a href="https://leetcode.com/problems/group-shifted-strings/#/description">Group Shifted Strings</a></td><td>31.3%</td><td>Easy</td></tr>
-    <tr><td>254</td><td>Factor Combinations</td><td>34.7%</td><td>Medium</td></tr>
+    <tr><td>254</td><td><a href="https://leetcode.com/problems/factor-combinations/#/description">Factor Combinations</a></td><td>34.7%</td><td>Medium</td></tr>
     <tr><td>262</td><td>Trips and Users</td><td>16.1%</td><td>Hard</td></tr>
     <tr><td>266</td><td><a href="https://leetcode.com/problems/palindrome-permutation/#/description">Palindrome Permutation</a></td><td>50.4%</td><td>Easy</td></tr>
     <tr><td>290</td><td><a href="https://leetcode.com/problems/word-pattern/#/description">Word Pattern</a></td><td>29.0%</td><td>Easy</td></tr>

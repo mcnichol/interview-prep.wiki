@@ -2,7 +2,7 @@
 
 ***
 
-[Adobe](/companies/adobe)
+[[companies/adobe]]
 
 [AirBnB](#companies/airbnb)
 

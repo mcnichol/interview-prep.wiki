@@ -2,7 +2,7 @@
 
 ***
 
-[Adobe](adobe) ![Alt text](images/amazon-icon.ico?raw=true)
+[Adobe](adobe) <img src="https://raw.githubusercontent.com/wiki/mcnichol/interview-prep/images/amazon-icon.ico" width="48">
 
 
 [AirBnB](airbnb)

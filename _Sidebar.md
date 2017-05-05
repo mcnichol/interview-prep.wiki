@@ -1,4 +1,5 @@
 Code Challenges By Company:
+---
 [Adobe](#adobe)
 ---
 [AirBnB](#airbnb)

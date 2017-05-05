@@ -2,7 +2,8 @@
 
 ***
 
-[Adobe](adobe)
+[Adobe](adobe) ![Alt text](images/amazon-icon.ico?raw=true)
+
 
 [AirBnB](airbnb)
 

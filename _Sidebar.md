@@ -4,34 +4,34 @@
 
 [Adobe](adobe)
 
-[AirBnB](#companies/airbnb)
+[AirBnB](airbnb)
 
-[Amazon](#companies/amazon)
+[Amazon](amazon)
 
-[Apple](#companies/apple)
+[Apple](apple)
 
-[Bloomberg](#companies/bloomberg)
+[Bloomberg](bloomberg)
 
-[Dropbox](#companies/dropbox)
+[Dropbox](dropbox)
 
-[Facebook](#companies/facebook)
+[Facebook](facebook)
 
-[Google](#companies/google)
+[Google](google)
 
-[LinkedIn](#companies/linkedin)
+[LinkedIn](linkedin)
 
-[Microsoft](#companies/microsoft)
+[Microsoft](microsoft)
 
-[Palantir](#companies/palantir)
+[Palantir](palantir)
 
-[Snapchat](#companies/snapchat)
+[Snapchat](snapchat)
 
-[Twitter](#companies/twitter)
+[Twitter](twitter)
 
-[Uber](#companies/uber)
+[Uber](uber)
 
-[Yahoo](#companies/yahoo)
+[Yahoo](yahoo)
 
-[Yelp](#companies/yelp)
+[Yelp](yelp)
 
-[Zenefit](#companies/zenefit)
+[Zenefit](zenefit)

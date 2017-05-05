@@ -1,7 +1,6 @@
 
 
 <table>
-    <tr><th colspan="4"><h2>Uber(42)</h2></th></tr>
     <tr><th>ID</th><th>Name</th><th>% Accepted</th><th>Difficulty</th></tr>   
     <tr><td>1</td><td><a href="https://leetcode.com/problems/two-sum/#/description">Two Sum</a></td><td>23.0%</td><td>Easy</td></tr>
     <tr><td>8</td><td>String to Integer (atoi)</td><td>13.5%</td><td>Easy</td></tr>

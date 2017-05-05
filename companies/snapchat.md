@@ -1,7 +1,6 @@
 
 
 <table>
-    <tr><th colspan="4"><h2>Snapchat(15)</h2></th></tr>
     <tr><th>ID</th><th>Name</th><th>% Accepted</th><th>Difficulty</th></tr>
     <tr><td>36</td><td>Valid Sudoku</td><td>30.5%</td><td>Easy</td></tr>
     <tr><td>39</td><td>Combination Sum</td><td>30.9%</td><td>Medium</td></tr>

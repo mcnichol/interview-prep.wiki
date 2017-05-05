@@ -1,7 +1,6 @@
 
 
 <table>
-    <tr><th colspan="4"><h2>Palantir(7)</h2></th></tr>
     <tr><th>ID</th><th>Name</th><th>% Accepted</th><th>Difficulty</th></tr>
     <tr><td>136</td><td><a href="https://leetcode.com/problems/single-number/#/description">Single Number</a></td><td>49.6%</td><td>Medium</td></tr>
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>

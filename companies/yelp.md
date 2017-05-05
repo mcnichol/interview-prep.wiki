@@ -1,5 +1,4 @@
 <table>
-    <tr><th colspan="4"><h2>Yelp(12)</h2></th></tr>
     <tr><th>ID</th><th>Name</th><th>% Accepted</th><th>Difficulty</th></tr>
     <tr><td>1</td><td><a href="https://leetcode.com/problems/two-sum/#/description">Two Sum</a></td><td>23.0%</td><td>Easy</td></tr>
     <tr><td>3</td><td><a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/#/description">Longest Substring Without Repeating Characters</a></td><td>21.9%</td><td>Medium</td></tr>

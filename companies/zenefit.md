@@ -1,5 +1,4 @@
 <table>
-    <tr><th colspan="4"><h2>Zenefit(21)</h2></th></tr>
     <tr><th>ID</th><th>Name</th><th>% Accepted</th><th>Difficulty</th></tr>
     <tr><td>4</td><td><a href="https://leetcode.com/problems/median-of-two-sorted-arrays/#/description">Median of Two Sorted Arrays</a></td><td>18.6%</td><td>Hard</td></tr>
     <tr><td>20</td><td><a href="https://leetcode.com/problems/valid-parentheses/#/description">Valid Parentheses</a></td><td>29.3%</td><td>Easy</td></tr>

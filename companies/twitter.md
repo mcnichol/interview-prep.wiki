@@ -1,7 +1,6 @@
 
 
 <table>
-    <tr><th colspan="4"><h2>Twitter(21)</h2></th></tr>
     <tr><th>ID</th><th>Name</th><th>% Accepted</th><th>Difficulty</th></tr>
     <tr><td>10</td><td><a href="https://leetcode.com/problems/regular-expression-matching/#/description">Regular Expression Matching</a></td><td>22.0%</td><td>Hard</td></tr>
     <tr><td>12</td><td>Integer to Roman</td><td>38.8%</td><td>Medium</td></tr>

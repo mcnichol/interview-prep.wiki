@@ -1,4 +1,3 @@
-<center><h1>Yahoo</h1>
 <table>
     <tr><th>ID</th><th>Name</th><th>% Accepted</th><th>Difficulty</th></tr>
     <tr><td>1</td><td><a href="https://leetcode.com/problems/two-sum/#/description">Two Sum</a></td><td>23.0%</td><td>Easy</td></tr>
@@ -13,4 +12,3 @@
     <tr><td>284</td><td>Peeking Iterator</td><td>33.5%</td><td>Medium</td></tr>
     <tr><td>297</td><td><a href="https://leetcode.com/problems/serialize-and-deserialize-binary-tree/#/description">Serialize and Deserialize Binary Tree</a></td><td>27.8%</td><td>Hard</td></tr>
 </table>
-</center>

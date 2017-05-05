@@ -1,5 +1,4 @@
 <table>
-    <tr><th colspan="4"><h2>Airbnb(20)</h2></th></tr>
     <tr><th>ID</th><th>Name</th><th>% Accepted</th><th>Difficulty</th></tr>
     <tr><td>1</td><td><a href="https://leetcode.com/problems/two-sum/#/description">Two Sum</a></td><td>23.0%</td><td>Easy</td></tr>
     <tr><td>2</td><td><a href="https://leetcode.com/problems/add-two-numbers/#/description">Add Two Numbers</a></td><td>23.0%</td><td>Medium</td></tr>

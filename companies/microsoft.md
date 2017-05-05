@@ -46,13 +46,13 @@
     <tr><td>138</td><td><a href="https://leetcode.com/problems/copy-list-with-random-pointer/#/description">Copy List with Random Pointer</a></td><td>26.1%</td><td>Hard</td></tr>
     <tr><td>141</td><td><a href="https://leetcode.com/problems/linked-list-cycle/#/description">Linked List Cycle</a></td><td>37.0%</td><td>Medium</td></tr>
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>
-    <tr><td>151</td><td>Reverse Words in a String</td><td>15.7%</td><td>Medium</td></tr>
+    <tr><td>151</td><td><a href="https://leetcode.com/problems/reverse-words-in-a-string/#/description">Reverse Words in a String</a></td><td>15.7%</td><td>Medium</td></tr>
     <tr><td>153</td><td>Find Minimum in Rotated Sorted Array</td><td>36.1%</td><td>Medium</td></tr>
     <tr><td>160</td><td><a href="https://leetcode.com/problems/intersection-of-two-linked-lists/#/description">Intersection of Two Linked Lists</a></td><td>30.2%</td><td>Easy</td></tr>
     <tr><td>162</td><td><a href="https://leetcode.com/problems/find-peak-element/#/description">Find Peak Element</a></td><td>33.0%</td><td>Medium</td></tr>
     <tr><td>165</td><td>Compare Version Numbers</td><td>17.4%</td><td>Easy</td></tr>
     <tr><td>168</td><td><a href="https://leetcode.com/problems/excel-sheet-column-title/#/description">Excel Sheet Column Title</a></td><td>21.6%</td><td>Easy</td></tr>
-    <tr><td>171</td><td>Excel Sheet Column Number</td><td>41.5%</td><td>Easy</td></tr>
+    <tr><td>171</td><td><a href="https://leetcode.com/problems/excel-sheet-column-number/#/description">Excel Sheet Column Number</a></td><td>41.5%</td><td>Easy</td></tr>
     <tr><td>173</td><td><a href="https://leetcode.com/problems/binary-search-tree-iterator/#/description">Binary Search Tree Iterator</a></td><td>34.5%</td><td>Medium</td></tr>
     <tr><td>174</td><td>Dungeon Game</td><td>20.8%</td><td>Hard</td></tr>
     <tr><td>186</td><td><a href="https://leetcode.com/problems/reverse-words-in-a-string-ii/#/description">Reverse Words in a String II</a></td><td>29.1%</td><td>Medium</td></tr>

@@ -11,9 +11,9 @@
     <tr><td>23</td><td><a href="https://leetcode.com/problems/merge-k-sorted-lists/#/description">Merge k Sorted Lists</a></td><td>23.3%</td><td>Hard</td></tr>
     <tr><td>24</td><td><a href="https://leetcode.com/problems/swap-nodes-in-pairs/#/description">Swap Nodes in Pairs</a></td><td>35.1%</td><td>Easy</td></tr>
     <tr><td>33</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/#/description">Search in Rotated Sorted Array</a></td><td>30.2%</td><td>Hard</td></tr>
-    <tr><td>36</td><td>Valid Sudoku</td><td>30.5%</td><td>Easy</td></tr>
-    <tr><td>37</td><td>Sudoku Solver</td><td>24.8%</td><td>Hard</td></tr>
-    <tr><td>39</td><td>Combination Sum</td><td>30.9%</td><td>Medium</td></tr>
+    <tr><td>36</td><td><a href="https://leetcode.com/problems/valid-sudoku/#/description">Valid Sudoku</a></td><td>30.5%</td><td>Easy</td></tr>
+    <tr><td>37</td><td><a href="https://leetcode.com/problems/sudoku-solver/#/description">Sudoku Solver</a></td><td>24.8%</td><td>Hard</td></tr>
+    <tr><td>39</td><td><a href="https://leetcode.com/problems/combination-sum/#/description">Combination Sum</a></td><td>30.9%</td><td>Medium</td></tr>
     <tr><td>49</td><td><a href="https://leetcode.com/problems/anagrams/#/description">Group Anagrams</a></td><td>27.4%</td><td>Medium</td></tr>
     <tr><td>54</td><td><a href="https://leetcode.com/problems/spiral-matrix/#/description">Spiral Matrix</a></td><td>22.5%</td><td>Medium</td></tr>
     <tr><td>76</td><td><a href="https://leetcode.com/problems/minimum-window-substring/#/description">Minimum Window Substring</a></td><td>21.2%</td><td>Hard</td></tr>
@@ -29,7 +29,7 @@
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>
     <tr><td>155</td><td><a href="https://leetcode.com/problems/min-stack/#/description">Min Stack</a></td><td>22.0%</td><td>Easy</td></tr>
     <tr><td>161</td><td><a href="https://leetcode.com/problems/one-edit-distance/#/description">One Edit Distance</a></td><td>28.4%</td><td>Medium</td></tr>
-    <tr><td>171</td><td>Excel Sheet Column Number</td><td>41.5%</td><td>Easy</td></tr>
+    <tr><td>171</td><td><a href="https://leetcode.com/problems/excel-sheet-column-number/#/description">Excel Sheet Column Number</a></td><td>41.5%</td><td>Easy</td></tr>
     <tr><td>186</td><td><a href="https://leetcode.com/problems/reverse-words-in-a-string-ii/#/description">Reverse Words in a String II</a></td><td>29.1%</td><td>Medium</td></tr>
     <tr><td>202</td><td><a href="https://leetcode.com/problems/happy-number/#/description">Happy Number</a></td><td>36.5%</td><td>Easy</td></tr>
     <tr><td>206</td><td><a href="https://leetcode.com/problems/reverse-linked-list/#/description">Reverse Linked List</a></a></td><td>39.4%</td><td>Easy</td></tr>

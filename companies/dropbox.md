@@ -7,6 +7,6 @@
     <tr><td>17</td><td><a href="https://leetcode.com/problems/letter-combinations-of-a-phone-number/#/description">Letter Combinations of a Phone Number</a></td><td>28.6%</td><td>Medium</td></tr>
     <tr><td>140</td><td><a href="https://leetcode.com/problems/word-break-ii/#/description">Word Break II</a></td><td>19.7%</td><td>Hard</td></tr>
     <tr><td>289</td><td><a href="https://leetcode.com/problems/game-of-life/#/description">Game of Life</a></td><td>34.2%</td><td>Medium</td></tr>
-    <tr><td>290</td><td>Word Pattern</td><td>29.0%</td><td>Easy</td></tr>
-    <tr><td>291</td><td>Word Pattern II</td><td>34.8%</td><td>Hard</td></tr>
+    <tr><td>290</td><td><a href="https://leetcode.com/problems/word-pattern/#/description">Word Pattern</a></td><td>29.0%</td><td>Easy</td></tr>
+    <tr><td>291</td><td><a href="https://leetcode.com/problems/word-pattern-ii/#/description">Word Pattern II</a></td><td>34.8%</td><td>Hard</td></tr>
 </table>

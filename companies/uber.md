@@ -40,8 +40,8 @@
     <tr><td>254</td><td>Factor Combinations</td><td>34.7%</td><td>Medium</td></tr>
     <tr><td>262</td><td>Trips and Users</td><td>16.1%</td><td>Hard</td></tr>
     <tr><td>266</td><td><a href="https://leetcode.com/problems/palindrome-permutation/#/description">Palindrome Permutation</a></td><td>50.4%</td><td>Easy</td></tr>
-    <tr><td>290</td><td>Word Pattern</td><td>29.0%</td><td>Easy</td></tr>
-    <tr><td>291</td><td>Word Pattern II</td><td>34.8%</td><td>Hard</td></tr>
+    <tr><td>290</td><td><a href="https://leetcode.com/problems/word-pattern/#/description">Word Pattern</a></td><td>29.0%</td><td>Easy</td></tr>
+    <tr><td>291</td><td><a href="https://leetcode.com/problems/word-pattern-ii/#/description">Word Pattern II</a></td><td>34.8%</td><td>Hard</td></tr>
     <tr><td>297</td><td><a href="https://leetcode.com/problems/serialize-and-deserialize-binary-tree/#/description">Serialize and Deserialize Binary Tree</a></td><td>27.8%</td><td>Hard</td></tr>
     <tr><td>337</td><td>House Robber III</td><td>37.0%</td><td>Medium</td></tr>
 </table>

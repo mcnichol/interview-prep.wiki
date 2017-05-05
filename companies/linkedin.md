@@ -7,16 +7,16 @@
     <tr><td>23</td><td><a href="https://leetcode.com/problems/merge-k-sorted-lists/#/description">Merge k Sorted Lists</a></td><td>23.3%</td><td>Hard</td></tr>
     <tr><td>33</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/#/description">Search in Rotated Sorted Array</a></td><td>30.2%</td><td>Hard</td></tr>
     <tr><td>34</td><td>Search for a Range</td><td>29.1%</td><td>Medium</td></tr>
-    <tr><td>46</td><td>Permutations</td><td>35.7%</td><td>Medium</td></tr>
+    <tr><td>46</td><td><a href="https://leetcode.com/problems/permutations/#/description">Permutations</a></td><td>35.7%</td><td>Medium</td></tr>
     <tr><td>47</td><td>Permutations II</td><td>28.0%</td><td>Medium</td></tr>
     <tr><td>50</td><td><a href="https://leetcode.com/problems/powx-n/#/description">Pow(x, n)</a></td><td>27.9%</td><td>Medium</td></tr>
-    <tr><td>53</td><td>Maximum Subarray</td><td>36.6%</td><td>Medium</td></tr>
+    <tr><td>53</td><td><a href="https://leetcode.com/problems/maximum-subarray/#/description">Maximum Subarray</a></td><td>36.6%</td><td>Medium</td></tr>
     <tr><td>56</td><td><a href="https://leetcode.com/problems/merge-intervals/#/description">Merge Intervals</a></td><td>25.3%</td><td>Hard</td></tr>
     <tr><td>57</td><td><a href="https://leetcode.com/problems/insert-interval/#/description">Insert Interval</a></td><td>23.8%</td><td>Hard</td></tr>
     <tr><td>65</td><td>Valid Number</td><td>12.1%</td><td>Hard</td></tr>
     <tr><td>68</td><td><a href="https://leetcode.com/problems/text-justification/#/description">Text Justification</a></td><td>16.1%</td><td>Hard</td></tr>
     <tr><td>76</td><td><a href="https://leetcode.com/problems/minimum-window-substring/#/description">Minimum Window Substring</a></td><td>21.2%</td><td>Hard</td></tr>
-    <tr><td>101</td><td>Symmetric Tree</td><td>33.9%</td><td>Easy</td></tr>
+    <tr><td>101</td><td><a href="https://leetcode.com/problems/symmetric-tree/#/description">Symmetric Tree</a></td><td>33.9%</td><td>Easy</td></tr>
     <tr><td>102</td><td><a href="https://leetcode.com/problems/binary-tree-level-order-traversal/#/description">Binary Tree Level Order Traversal</a></td><td>32.7%</td><td>Easy</td></tr>
     <tr><td>103</td><td>Binary Tree Zigzag Level Order Traversal</td><td>28.6%</td><td>Medium</td></tr>
     <tr><td>104</td><td>Maximum Depth of Binary Tree</td><td>47.8%</td><td>Easy</td></tr>

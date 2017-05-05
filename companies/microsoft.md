@@ -17,22 +17,22 @@
     <tr><td>26</td><td><a href="https://leetcode.com/problems/remove-duplicates-from-sorted-array/#/description">Remove Duplicates from Sorted Array</a></td><td>33.4%</td><td>Easy</td></tr>
     <tr><td>28</td><td><a href="https://leetcode.com/problems/implement-strstr/#/description">Implement strStr()</a></td><td>24.8%</td><td>Easy</td></tr>
     <tr><td>33</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/#/description">Search in Rotated Sorted Array</a></td><td>30.2%</td><td>Hard</td></tr>
-    <tr><td>46</td><td>Permutations</td><td>35.7%</td><td>Medium</td></tr>
-    <tr><td>47</td><td>Permutations II</td><td>28.0%</td><td>Medium</td></tr>
+    <tr><td>46</td><td><a href="https://leetcode.com/problems/permutations/#/description">Permutations</a></td><td>35.7%</td><td>Medium</td></tr>
+    <tr><td>47</td><td><a href="https://leetcode.com/problems/permutations-ii/#/description">Permutations II</a></td><td>28.0%</td><td>Medium</td></tr>
     <tr><td>48</td><td><a href="https://leetcode.com/problems/rotate-image/#/description">Rotate Image</a></td><td>34.6%</td><td>Medium</td></tr>
-    <tr><td>53</td><td>Maximum Subarray</td><td>36.6%</td><td>Medium</td></tr>
+    <tr><td>53</td><td><a href="https://leetcode.com/problems/maximum-subarray/#/description">Maximum Subarray</a></td><td>36.6%</td><td>Medium</td></tr>
     <tr><td>54</td><td><a href="https://leetcode.com/problems/spiral-matrix/#/description">Spiral Matrix</a></td><td>22.5%</td><td>Medium</td></tr>
-    <tr><td>55</td><td>Jump Game</td><td>28.2%</td><td>Medium</td></tr>
+    <tr><td>55</td><td><a href="https://leetcode.com/problems/jump-game/#/description">Jump Game</a></td><td>28.2%</td><td>Medium</td></tr>
     <tr><td>56</td><td><a href="https://leetcode.com/problems/merge-intervals/#/description">Merge Intervals</a></td><td>25.3%</td><td>Hard</td></tr>
     <tr><td>71</td><td><a href="https://leetcode.com/problems/simplify-path/#/description">Simplify Path</a></td><td>21.9%</td><td>Medium</td></tr>
-    <tr><td>73</td><td>Set Matrix Zeroes</td><td>33.4%</td><td>Medium</td></tr>
+    <tr><td>73</td><td><a href="https://leetcode.com/problems/set-matrix-zeroes/#/description">Set Matrix Zeroes</a></td><td>33.4%</td><td>Medium</td></tr>
     <tr><td>75</td><td><a href="https://leetcode.com/problems/sort-colors/#/description">Sort Colors</a></td><td>34.7%</td><td>Medium</td></tr>
     <tr><td>79</td><td><a href="https://leetcode.com/problems/word-search/#/description">Word Search</a></td><td>22.9%</td><td>Medium</td></tr>
     <tr><td>88</td><td><a href="https://leetcode.com/problems/merge-sorted-array/#/description">Merge Sorted Array</a></td><td>30.0%</td><td>Easy</td></tr>
     <tr><td>91</td><td><a href="https://leetcode.com/problems/decode-ways/#/description">Decode Ways</a></td><td>17.5%</td><td>Medium</td></tr>
-    <tr><td>94</td><td>Binary Tree Inorder Traversal</td><td>39.6%</td><td>Medium</td></tr>
+    <tr><td>94</td><td><a href="https://leetcode.com/problems/binary-tree-inorder-traversal/#/description">Binary Tree Inorder Traversal</a></td><td>39.6%</td><td>Medium</td></tr>
     <tr><td>98</td><td><a href="https://leetcode.com/problems/validate-binary-search-tree/#/description">Validate Binary Search Tree</a></td><td>20.9%</td><td>Medium</td></tr>
-    <tr><td>101</td><td>Symmetric Tree</td><td>33.9%</td><td>Easy</td></tr>
+    <tr><td>101</td><td><a href="https://leetcode.com/problems/symmetric-tree/#/description">Symmetric Tree</a></td><td>33.9%</td><td>Easy</td></tr>
     <tr><td>102</td><td><a href="https://leetcode.com/problems/binary-tree-level-order-traversal/#/description">Binary Tree Level Order Traversal</a></td><td>32.7%</td><td>Easy</td></tr>
     <tr><td>103</td><td>Binary Tree Zigzag Level Order Traversal</td><td>28.6%</td><td>Medium</td></tr>
     <tr><td>106</td><td>Construct Binary Tree from Inorder and Postorder Traversal</td><td>29.0%</td><td>Medium</td></tr>

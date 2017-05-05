@@ -3,7 +3,7 @@
 <table>
     <tr><th>ID</th><th>Name</th><th>% Accepted</th><th>Difficulty</th></tr>
     <tr><td>1</td><td><a href="https://leetcode.com/problems/two-sum/#/description">Two Sum</a></td><td>23.0%</td><td>Easy</td></tr>
-    <tr><td>21</td><td>Merge Two Sorted Lists</td><td>35.4%</td><td>Easy</td></tr>
+    <tr><td>21</td><td><a href="https://leetcode.com/problems/merge-two-sorted-lists/#/description">Merge Two Sorted Lists</a></td><td>35.4%</td><td>Easy</td></tr>
     <tr><td>23</td><td><a href="https://leetcode.com/problems/merge-k-sorted-lists/#/description">Merge k Sorted Lists</a></td><td>23.3%</td><td>Hard</td></tr>
     <tr><td>33</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/#/description">Search in Rotated Sorted Array</a></td><td>30.2%</td><td>Hard</td></tr>
     <tr><td>34</td><td>Search for a Range</td><td>29.1%</td><td>Medium</td></tr>

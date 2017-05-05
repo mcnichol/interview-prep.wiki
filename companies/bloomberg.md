@@ -5,15 +5,15 @@
     <tr><td>1</td><td><a href="https://leetcode.com/problems/two-sum/#/description">Two Sum</a></td><td>23.0%</td><td>Easy</td></tr>
     <tr><td>2</td><td><a href="https://leetcode.com/problems/add-two-numbers/#/description">Add Two Numbers</a></td><td>23.0%</td><td>Medium</td></tr>
     <tr><td>3</td><td><a href="https://leetcode.com/problems/longest-substring-without-repeating-characters/#/description">Longest Substring Without Repeating Characters</a></td><td>21.9%</td><td>Medium</td></tr>
-    <tr><td>5</td><td>Longest Palindromic Substring</td><td>23.0%</td><td>Medium</td></tr>
+    <tr><td>5</td><td><a href="https://leetcode.com/problems/longest-palindromic-substring/#/description">Longest Palindromic Substring</a></td><td>23.0%</td><td>Medium</td></tr>
     <tr><td>7</td><td>Reverse Integer</td><td>23.6%</td><td>Easy</td></tr>
-    <tr><td>8</td><td>String to Integer (atoi)</td><td>13.5%</td><td>Easy</td></tr>
+    <tr><td>8</td><td><a href="https://leetcode.com/problems/string-to-integer-atoi/#/description">String to Integer (atoi)</a></td><td>13.5%</td><td>Easy</td></tr>
     <tr><td>11</td><td>Container With Most Water</td><td>34.5%</td><td>Medium</td></tr>
     <tr><td>13</td><td><a href="https://leetcode.com/problems/roman-to-integer/#/description">Roman to Integer</a></td><td>39.2%</td><td>Easy</td></tr>
     <tr><td>15</td><td><a href="https://leetcode.com/problems/3sum/#/description">3Sum</a></td><td>18.8%</td><td>Medium</td></tr>
     <tr><td>16</td><td>3Sum Closest</td><td>29.0%</td><td>Medium</td></tr>
     <tr><td>20</td><td><a href="https://leetcode.com/problems/valid-parentheses/#/description">Valid Parentheses</a></td><td>29.3%</td><td>Easy</td></tr>
-    <tr><td>24</td><td>Swap Nodes in Pairs</td><td>35.1%</td><td>Easy</td></tr>
+    <tr><td>24</td><td><a href="https://leetcode.com/problems/swap-nodes-in-pairs/#/description">Swap Nodes in Pairs</a></td><td>35.1%</td><td>Easy</td></tr>
     <tr><td>26</td><td><a href="https://leetcode.com/problems/remove-duplicates-from-sorted-array/#/description">Remove Duplicates from Sorted Array</a></td><td>33.4%</td><td>Easy</td></tr>
     <tr><td>33</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/#/description">Search in Rotated Sorted Array</a></td><td>30.2%</td><td>Hard</td></tr>
     <tr><td>42</td><td><a href="https://leetcode.com/problems/trapping-rain-water/#/description">Trapping Rain Water</a></td><td>32.2%</td><td>Hard</td></tr>
@@ -38,9 +38,9 @@
     <tr><td>121</td><td><a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock/#/description">Best Time to Buy and Sell Stock</a></td><td>36.0%</td><td>Easy</td></tr>
     <tr><td>122</td><td>Best Time to Buy and Sell Stock II</td><td>42.2%</td><td>Medium</td></tr>
     <tr><td>131</td><td>Palindrome Partitioning</td><td>27.6%</td><td>Medium</td></tr>
-    <tr><td>138</td><td>Copy List with Random Pointer</td><td>26.1%</td><td>Hard</td></tr>
+    <tr><td>138</td><td><a href="https://leetcode.com/problems/copy-list-with-random-pointer/#/description">Copy List with Random Pointer</a></td><td>26.1%</td><td>Hard</td></tr>
     <tr><td>139</td><td><a href="https://leetcode.com/problems/word-break/#/description">Word Break</a></td><td>25.2%</td><td>Medium</td></tr>
-    <tr><td>141</td><td>Linked List Cycle</td><td>37.0%</td><td>Medium</td></tr>
+    <tr><td>141</td><td><a href="https://leetcode.com/problems/linked-list-cycle/#/description">Linked List Cycle</a></td><td>37.0%</td><td>Medium</td></tr>
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>
     <tr><td>151</td><td>Reverse Words in a String</td><td>15.7%</td><td>Medium</td></tr>
     <tr><td>155</td><td><a href="https://leetcode.com/problems/min-stack/#/description">Min Stack</a></td><td>22.0%</td><td>Easy</td></tr>

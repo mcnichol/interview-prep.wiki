@@ -3,11 +3,11 @@
     <tr><td>1</td><td><a href="https://leetcode.com/problems/two-sum/#/description">Two Sum</a></td><td>23.0%</td><td>Easy</td></tr>
     <tr><td>4</td><td><a href="https://leetcode.com/problems/median-of-two-sorted-arrays/#/description">Median of Two Sorted Arrays</a></td><td>18.6%</td><td>Hard</td></tr>
     <tr><td>7</td><td>Reverse Integer</td><td>23.6%</td><td>Easy</td></tr>
-    <tr><td>21</td><td>Merge Two Sorted Lists</td><td>35.4%</td><td>Easy</td></tr>
+    <tr><td>21</td><td><a href="https://leetcode.com/problems/merge-two-sorted-lists/#/description">Merge Two Sorted Lists</a></td><td>35.4%</td><td>Easy</td></tr>
     <tr><td>28</td><td><a href="https://leetcode.com/problems/implement-strstr/#/description">Implement strStr()</a></td><td>24.8%</td><td>Easy</td></tr>
     <tr><td>36</td><td>Valid Sudoku</td><td>30.5%</td><td>Easy</td></tr>
     <tr><td>42</td><td><a href="https://leetcode.com/problems/trapping-rain-water/#/description">Trapping Rain Water</a></td><td>32.2%</td><td>Hard</td></tr>
-    <tr><td>48</td><td>Rotate Image</td><td>34.6%</td><td>Medium</td></tr>
+    <tr><td>48</td><td><a href="https://leetcode.com/problems/rotate-image/#/description">Rotate Image</a></td><td>34.6%</td><td>Medium</td></tr>
     <tr><td>69</td><td><a href="https://leetcode.com/problems/sqrtx/#/description">Sqrt(x)</a></td><td>25.2%</td><td>Medium</td></tr>
     <tr><td>70</td><td><a href="https://leetcode.com/problems/climbing-stairs/#/description">Climbing Stairs</a></td><td>36.7%</td><td>Easy</td></tr>
     <tr><td>102</td><td><a href="https://leetcode.com/problems/binary-tree-level-order-traversal/#/description">Binary Tree Level Order Traversal</a></td><td>32.7%</td><td>Easy</td></tr>

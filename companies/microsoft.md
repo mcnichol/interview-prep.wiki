@@ -5,21 +5,21 @@
     <tr><td>1</td><td><a href="https://leetcode.com/problems/two-sum/#/description">Two Sum</a></td><td>23.0%</td><td>Easy</td></tr>
     <tr><td>2</td><td><a href="https://leetcode.com/problems/add-two-numbers/#/description">Add Two Numbers</a></td><td>23.0%</td><td>Medium</td></tr>
     <tr><td>4</td><td><a href="https://leetcode.com/problems/median-of-two-sorted-arrays/#/description">Median of Two Sorted Arrays</a></td><td>18.6%</td><td>Hard</td></tr>
-    <tr><td>5</td><td>Longest Palindromic Substring</td><td>23.0%</td><td>Medium</td></tr>
-    <tr><td>8</td><td>String to Integer (atoi)</td><td>13.5%</td><td>Easy</td></tr>
+    <tr><td>5</td><td><a href="https://leetcode.com/problems/longest-palindromic-substring/#/description">Longest Palindromic Substring</a></td><td>23.0%</td><td>Medium</td></tr>
+    <tr><td>8</td><td><a href="https://leetcode.com/problems/string-to-integer-atoi/#/description">String to Integer (atoi)</a></td><td>13.5%</td><td>Easy</td></tr>
     <tr><td>13</td><td><a href="https://leetcode.com/problems/roman-to-integer/#/description">Roman to Integer</a></td><td>39.2%</td><td>Easy</td></tr>
     <tr><td>15</td><td><a href="https://leetcode.com/problems/3sum/#/description">3Sum</a></td><td>18.8%</td><td>Medium</td></tr>
     <tr><td>20</td><td><a href="https://leetcode.com/problems/valid-parentheses/#/description">Valid Parentheses</a></td><td>29.3%</td><td>Easy</td></tr>
-    <tr><td>21</td><td>Merge Two Sorted Lists</td><td>35.4%</td><td>Easy</td></tr>
+    <tr><td>21</td><td><a href="https://leetcode.com/problems/merge-two-sorted-lists/#/description">Merge Two Sorted Lists</a></td><td>35.4%</td><td>Easy</td></tr>
     <tr><td>23</td><td><a href="https://leetcode.com/problems/merge-k-sorted-lists/#/description">Merge k Sorted Lists</a></td><td>23.3%</td><td>Hard</td></tr>
-    <tr><td>24</td><td>Swap Nodes in Pairs</td><td>35.1%</td><td>Easy</td></tr>
+    <tr><td>24</td><td><a href="https://leetcode.com/problems/swap-nodes-in-pairs/#/description">Swap Nodes in Pairs</a></td><td>35.1%</td><td>Easy</td></tr>
     <tr><td>25</td><td><a href="https://leetcode.com/problems/reverse-nodes-in-k-group/#/description">Reverse Nodes in k-Group</a></td><td>27.5%</td><td>Hard</td></tr>
     <tr><td>26</td><td><a href="https://leetcode.com/problems/remove-duplicates-from-sorted-array/#/description">Remove Duplicates from Sorted Array</a></td><td>33.4%</td><td>Easy</td></tr>
     <tr><td>28</td><td><a href="https://leetcode.com/problems/implement-strstr/#/description">Implement strStr()</a></td><td>24.8%</td><td>Easy</td></tr>
     <tr><td>33</td><td><a href="https://leetcode.com/problems/search-in-rotated-sorted-array/#/description">Search in Rotated Sorted Array</a></td><td>30.2%</td><td>Hard</td></tr>
     <tr><td>46</td><td>Permutations</td><td>35.7%</td><td>Medium</td></tr>
     <tr><td>47</td><td>Permutations II</td><td>28.0%</td><td>Medium</td></tr>
-    <tr><td>48</td><td>Rotate Image</td><td>34.6%</td><td>Medium</td></tr>
+    <tr><td>48</td><td><a href="https://leetcode.com/problems/rotate-image/#/description">Rotate Image</a></td><td>34.6%</td><td>Medium</td></tr>
     <tr><td>53</td><td>Maximum Subarray</td><td>36.6%</td><td>Medium</td></tr>
     <tr><td>54</td><td><a href="https://leetcode.com/problems/spiral-matrix/#/description">Spiral Matrix</a></td><td>22.5%</td><td>Medium</td></tr>
     <tr><td>55</td><td>Jump Game</td><td>28.2%</td><td>Medium</td></tr>
@@ -43,8 +43,8 @@
     <tr><td>121</td><td><a href="https://leetcode.com/problems/best-time-to-buy-and-sell-stock/#/description">Best Time to Buy and Sell Stock</a></td><td>36.0%</td><td>Easy</td></tr>
     <tr><td>124</td><td>Binary Tree Maximum Path Sum</td><td>23.3%</td><td>Hard</td></tr>
     <tr><td>125</td><td><a href="https://leetcode.com/problems/valid-palindrome/#/description">Valid Palindrome</a></td><td>23.8%</td><td>Easy</td></tr>
-    <tr><td>138</td><td>Copy List with Random Pointer</td><td>26.1%</td><td>Hard</td></tr>
-    <tr><td>141</td><td>Linked List Cycle</td><td>37.0%</td><td>Medium</td></tr>
+    <tr><td>138</td><td><a href="https://leetcode.com/problems/copy-list-with-random-pointer/#/description">Copy List with Random Pointer</a></td><td>26.1%</td><td>Hard</td></tr>
+    <tr><td>141</td><td><a href="https://leetcode.com/problems/linked-list-cycle/#/description">Linked List Cycle</a></td><td>37.0%</td><td>Medium</td></tr>
     <tr><td>146</td><td><a href="https://leetcode.com/problems/lru-cache/#/description">LRU Cache</a></td><td>15.8%</td><td>Hard</td></tr>
     <tr><td>151</td><td>Reverse Words in a String</td><td>15.7%</td><td>Medium</td></tr>
     <tr><td>153</td><td>Find Minimum in Rotated Sorted Array</td><td>36.1%</td><td>Medium</td></tr>
@@ -55,11 +55,11 @@
     <tr><td>171</td><td>Excel Sheet Column Number</td><td>41.5%</td><td>Easy</td></tr>
     <tr><td>173</td><td><a href="https://leetcode.com/problems/binary-search-tree-iterator/#/description">Binary Search Tree Iterator</a></td><td>34.5%</td><td>Medium</td></tr>
     <tr><td>174</td><td>Dungeon Game</td><td>20.8%</td><td>Hard</td></tr>
-    <tr><td>186</td><td>Reverse Words in a String II</td><td>29.1%</td><td>Medium</td></tr>
+    <tr><td>186</td><td><a href="https://leetcode.com/problems/reverse-words-in-a-string-ii/#/description">Reverse Words in a String II</a></td><td>29.1%</td><td>Medium</td></tr>
     <tr><td>189</td><td>Rotate Array</td><td>21.1%</td><td>Easy</td></tr>
     <tr><td>191</td><td>Number of 1 Bits</td><td>37.5%</td><td>Easy</td></tr>
     <tr><td>200</td><td><a href="https://leetcode.com/problems/number-of-islands/#/description">Number of Islands</a></td><td>27.6%</td><td>Medium</td></tr>
-    <tr><td>204</td><td>Count Primes</td><td>24.2%</td><td>Easy</td></tr>
+    <tr><td>204</td><td><a href="https://leetcode.com/problems/count-primes/#/description">Count Primes</a></td><td>24.2%</td><td>Easy</td></tr>
     <tr><td>206</td><td><a href="https://leetcode.com/problems/reverse-linked-list/#/description">Reverse Linked List</a></a></td><td>39.4%</td><td>Easy</td></tr>
     <tr><td>208</td><td><a href="https://leetcode.com/problems/implement-trie-prefix-tree/#/description">Implement Trie (Prefix Tree)</a></td><td>25.3%</td><td>Medium</td></tr>
     <tr><td>212</td><td><a href="https://leetcode.com/problems/word-search-ii/#/description">Word Search II</a></td><td>19.3%</td><td>Hard</td></tr>

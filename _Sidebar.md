@@ -2,12 +2,11 @@
 
 ***
 
-[Adobe](adobe) <img src="https://raw.githubusercontent.com/wiki/mcnichol/interview-prep/images/amazon-icon.ico" width="48">
-
+[Adobe](adobe) 
 
 [AirBnB](airbnb)
 
-[Amazon](amazon)
+<a href="amazon"><img src="https://raw.githubusercontent.com/wiki/mcnichol/interview-prep/images/amazon-icon.ico" text="amazon" width="24"></a>
 
 [Apple](apple)
 
